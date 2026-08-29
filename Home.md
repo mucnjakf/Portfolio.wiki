@@ -10,3 +10,4 @@ post mvp
 - fix edu and exp image border color
 - maknuti copy s kraja
 - zamjenit kanban i scrum
+- Postmvp expand on each section, ie projects
