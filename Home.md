@@ -11,3 +11,5 @@ post mvp
 - maknuti copy s kraja
 - zamjenit kanban i scrum
 - Postmvp expand on each section, ie projects
+- dodati sekciju za projekte minimalist
+- projects preimenovati u collaborations or contracts
