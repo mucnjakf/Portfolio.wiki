@@ -5,3 +5,4 @@ post mvp
 - Postmvp expand on each section, ie projects
 - dodati sekciju za projekte minimalist
 - u projects: razdvojiti web i mobile screen ovisno o appu
+- update porfolio da sadrzava sve za minimalista
